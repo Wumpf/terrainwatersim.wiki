@@ -15,9 +15,10 @@ Some experiments with realtime water &amp; erosion simulation on heightfield ter
 ## Simulation
 
 ## Water Simulation
-Heightfield water: "Column base Water simulation"\\
--> Water in column, each column connected to 4 neighbors with "virtual pipes".\\
+Heightfield water: "Column base Water simulation"
+Water in column, each column connected to 4 neighbors with "virtual pipes".
 **Outgoing** flow in each of the 4 directions is saved per heightfield-pixel.
+
 Idea relatively good explained and why the outgoing-flow thing is so important can be found [here](https://smartech.gatech.edu/bitstream/handle/1853/3599/94-32.pdf;jsessionid=D2544DF87A92278ACE32D34E986C09BB.smart2?sequence=1).
 While being not very detailed [Theses slides](http://www.matthiasmueller.info/talks/gdc2008.pdf) can give a very good overview what this is all about.
 
