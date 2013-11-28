@@ -31,12 +31,22 @@ Some experiments with realtime water &amp; erosion simulation on heightfield ter
 ### Sky Rendering
 Cheap gradient rendered with fullscreen triangle after everything else (todo)
 
+## Notes on Code
+* Using some fancy C++11 feature
+* Renderer is based on some gl wrapper classes that are **not** meant to abstract OpenGL but just to make things easier
+
 # Todo/Planned Features
 (List not complete, mostly a memory aid to my self)
 
-* Water Rendering
-** Implement visible Waterflow like described here:
-http://www.slideshare.net/alexvlachos/siggraph-2010-water-flow-in-portal-2
-* Fancy erosion stuff
-* Moar sliders
+## Rendering
+* Implement visible Waterflow like described [here](http://www.slideshare.net/alexvlachos/siggraph-2010-water-flow-in-portal-2)
 * Athmospheric Scattering
+
+## Simulation
+* Fancy erosion stuff
+* [Water Spray](https://smartech.gatech.edu/bitstream/handle/1853/3599/94-32.pdf;jsessionid=D2544DF87A92278ACE32D34E986C09BB.smart2?sequence=1)?
+* Moar sliders
+
+## Misc
+* Moar sliders
+* More OpenGL wrapper stuff
