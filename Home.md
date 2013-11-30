@@ -29,6 +29,7 @@ While being not very detailed [Theses slides](http://www.matthiasmueller.info/ta
 
 ## Rendering
 * Simple Forward renderer
+* Gamma correct Rendering - it is [really simple](http://www.g-truc.net/post-0263.html), try it if you haven't already!
 * The definite [Fog](http://www.iquilezles.org/www/articles/fog/fog.htm)
 * One directional light atm
 
