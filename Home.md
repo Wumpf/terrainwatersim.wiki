@@ -13,8 +13,10 @@ Some experiments with realtime water &amp; erosion simulation on heightfield ter
 * [AntTweakBar](anttweakbar.sourceforge.net/)
 
 ## Simulation
+* The most of the sources were already GPU orientated, but almost none of them used the features of modern hardware. I rearranged nearly everything and make very often use of Compute Shader, Indirect Draw and other modern features.
+* Simulation in fixed timesteps - each frame the simulation steps n times, number of steps per second is constant.
 
-## Water Simulation
+### Water Simulation
 Heightfield water: "Column base Water simulation"
 Water in column, each column connected to 4 neighbors with "virtual pipes".
 **Outgoing** flow in each of the 4 directions is saved per heightfield-pixel.
@@ -22,13 +24,18 @@ Water in column, each column connected to 4 neighbors with "virtual pipes".
 Idea relatively good explained and why the outgoing-flow thing is so important can be found [here](https://smartech.gatech.edu/bitstream/handle/1853/3599/94-32.pdf;jsessionid=D2544DF87A92278ACE32D34E986C09BB.smart2?sequence=1).
 While being not very detailed [Theses slides](http://www.matthiasmueller.info/talks/gdc2008.pdf) can give a very good overview what this is all about.
 
-## Erosion Simulation
+### Erosion Simulation
 (todo: Short explanation, give some references)
 
 ## Rendering
+* Simple Forward renderer
+* The definite [Fog](http://www.iquilezles.org/www/articles/fog/fog.htm)
+* One directional light atm
 
 ### Terrain Rendering
-(todo: Short explanation, give some reference
+* [Texture Blending](http://www.gamedev.net/page/resources/_/technical/graphics-programming-and-theory/advanced-terrain-texture-splatting-r3287#)
+* [Fresnel is great everywhere!](http://filmicgames.com/archives/557)
+* Screenspace Tesselation inspired by [this](https://developer.nvidia.com/sites/default/files/akamai/gamedev/files/sdk/11/TerrainTessellation_WhitePaper.pdf). Solved crack problem with triangle patches instead, no fine displacement map as described in the paper. Uses instancing, only 3 draw calls (one per Patch - full, one transition, two transisions)
 
 ### Water Rendering
 (todo: Short explanation, give some references)
