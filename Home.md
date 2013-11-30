@@ -39,6 +39,9 @@ While being not very detailed [Theses slides](http://www.matthiasmueller.info/ta
 * Screenspace Tesselation inspired by [this](https://developer.nvidia.com/sites/default/files/akamai/gamedev/files/sdk/11/TerrainTessellation_WhitePaper.pdf). Solved crack problem with triangle patches instead, no fine displacement map as described in the paper. Uses instancing, only 3 draw calls (one per Patch - full, one transition, two transisions)
 
 ### Water Rendering
+* Reuses grid from terrain. Almost the same geometry setup, but cull patches under terrain in Control shader
+* some [Refraction with screen mask](http://http.developer.nvidia.com/GPUGems2/gpugems2_chapter19.html) - scaled with water depth for more realism
+
 (todo: Short explanation, give some references)
 
 ### Sky Rendering
