@@ -7,10 +7,10 @@ Some experiments with realtime water &amp; erosion simulation on heightfield ter
 * OpenGL 4.3
 
 ## Dependencies
-* trunk version of [ezEngine](http://www.ezengine.net/) (also taking a minor part into its development)
-** Used for File IO, Memory Management, Basic Math, Window creation, Input, ...
-* [GLU](http://glew.sourceforge.net/)
-* [AntTweakBar](anttweakbar.sourceforge.net/)
+* trunk version of [ezEngine](http://www.ezengine.net/) - I also taking a minor part in its development
+_(File IO, Memory Management, Basic Math, Window creation, Input, ...)_
+* [GLEW](http://glew.sourceforge.net/) (OpenGL function wrangler)
+* [AntTweakBar](anttweakbar.sourceforge.net/) _(DropIn solution for tweak variables)_
 
 ## Simulation
 * The most of the sources were already GPU orientated, but almost none of them used the features of modern hardware. I rearranged nearly everything and make very often use of Compute Shader, Indirect Draw and other modern features.
