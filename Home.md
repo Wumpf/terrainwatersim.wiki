@@ -40,9 +40,7 @@ While being not very detailed [Theses slides](http://www.matthiasmueller.info/ta
 
 ### Water Rendering
 * Reuses grid from terrain. Almost the same geometry setup, but cull patches under terrain in Control shader
-* some [Refraction with screen mask](http://http.developer.nvidia.com/GPUGems2/gpugems2_chapter19.html) - scaled with water depth for more realism
-
-(todo: Short explanation, give some references)
+* tossed informations mainly from [this article](http://www.gamedev.net/page/reference/index.html/_/technical/graphics-programming-and-theory/rendering-water-as-a-post-process-effect-r2642) and from (this thread)[http://www.gamedev.net/topic/527145-rendering-natural-waters-coefficients-conversion/] around until I something came out I was confident with
 
 ### Sky Rendering
 Cheap gradient rendered with fullscreen triangle after everything else (todo)
