@@ -3,7 +3,7 @@ Some experiments with realtime water &amp; erosion simulation on heightfield ter
 # Technology, How stuff works
 
 ## Basics
-* C++11 (using mainly Visual Studio 2013
+* C++11 (using mainly Visual Studio 2013)
 * OpenGL 4.3
 
 ## Dependencies
