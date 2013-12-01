@@ -15,6 +15,7 @@ _(File IO, Memory Management, Basic Math, Window creation, Input, ...)_
 ## Simulation
 * The most of the sources were already GPU orientated, but almost none of them used the features of modern hardware. I rearranged nearly everything and make very often use of Compute Shader, Indirect Draw and other modern features.
 * Simulation in fixed timesteps - each frame the simulation steps n times, number of steps per second is constant.
+* Much FP32 :( - everything else limits the simulation or makes it explode
 
 ### Water Simulation
 Heightfield water: "Column base Water simulation"
@@ -23,6 +24,10 @@ Water in column, each column connected to 4 neighbors with "virtual pipes".
 
 Idea relatively good explained and why the outgoing-flow thing is so important can be found [here](https://smartech.gatech.edu/bitstream/handle/1853/3599/94-32.pdf;jsessionid=D2544DF87A92278ACE32D34E986C09BB.smart2?sequence=1).
 While being not very detailed [Theses slides](http://www.matthiasmueller.info/talks/gdc2008.pdf) can give a very good overview what this is all about.
+
+* Outgoing flow RGBA32F
+* Two passes atm: Compute outgoing flow, Apply flow
+* Output flow map on the fly in second pass (RG16f)
 
 ### Erosion Simulation
 (todo: Short explanation, give some references)
@@ -41,6 +46,8 @@ While being not very detailed [Theses slides](http://www.matthiasmueller.info/ta
 ### Water Rendering
 * Reuses grid from terrain. Almost the same geometry setup, but cull patches under terrain in Control shader
 * tossed informations mainly from [this article](http://www.gamedev.net/page/reference/index.html/_/technical/graphics-programming-and-theory/rendering-water-as-a-post-process-effect-r2642) and from (this thread)[http://www.gamedev.net/topic/527145-rendering-natural-waters-coefficients-conversion/] around until I something came out I was confident with
+* [Flow](http://www.slideshare.net/alexvlachos/siggraph-2010-water-flow-in-portal-2) from flowmap
+* Some Foam for fast water (also influenced by flow map)
 
 ### Sky Rendering
 Cheap gradient rendered with fullscreen triangle after everything else (todo)
@@ -52,9 +59,13 @@ Cheap gradient rendered with fullscreen triangle after everything else (todo)
 # Todo/Planned Features
 (List not complete, mostly a memory aid to my self)
 
+## Handling
+* Add/Remove water with mouse
+
 ## Rendering
-* Implement visible Waterflow like described [here](http://www.slideshare.net/alexvlachos/siggraph-2010-water-flow-in-portal-2)
 * Athmospheric Scattering
+* Compute Irradiance Spherical Harmonic from Skybox to light water and terrain
+* Vegetation
 
 ## Simulation
 * Fancy erosion stuff
@@ -62,5 +73,6 @@ Cheap gradient rendered with fullscreen triangle after everything else (todo)
 * Moar sliders
 
 ## Misc
-* Moar sliders
-* More OpenGL wrapper stuff
+* Moar sliders - make more stuff tweakable, still many magic numbers in code
+* Less sliders - make parameters more interdependant, compute stuff; make things tweakable the EASY way
+* More OpenGL wrapper stuff - especially these Samplers are annoying!
