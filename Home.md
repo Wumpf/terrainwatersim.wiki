@@ -65,12 +65,18 @@ Cheap gradient rendered with fullscreen triangle after everything else (todo)
 ## Rendering
 * Athmospheric Scattering
 * Compute Irradiance Spherical Harmonic from Skybox to light water and terrain
-* Vegetation
+* Grass
+* Culling
+* Other Vegetation?
+* Clouds
+* Rain
 
 ## Simulation
+* Shared Memory Optimizations - there is much to gain!
 * Fancy erosion stuff
+* Wind
+* Rain/Evaporation
 * [Water Spray](https://smartech.gatech.edu/bitstream/handle/1853/3599/94-32.pdf;jsessionid=D2544DF87A92278ACE32D34E986C09BB.smart2?sequence=1)?
-* Moar sliders
 
 ## Misc
 * Moar sliders - make more stuff tweakable, still many magic numbers in code
