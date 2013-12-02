@@ -64,12 +64,14 @@ Cheap gradient rendered with fullscreen triangle after everything else (todo)
 
 ## Rendering
 * Athmospheric Scattering
+* Better grid topology (suck atm when it comes to water intersection & popping reduction)
 * Compute Irradiance Spherical Harmonic from Skybox to light water and terrain
 * Grass
 * Culling
 * Other Vegetation?
 * Clouds
 * Rain
+* [Deferred MSAA](http://mynameismjp.wordpress.com/2010/08/16/deferred-msaa/) sounds like a good idea
 
 ## Simulation
 * Shared Memory Optimizations - there is much to gain!
