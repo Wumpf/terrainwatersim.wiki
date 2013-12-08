@@ -63,8 +63,9 @@ Athmospheric scattering, rendered into a fairly low res cubemap (doesn't realy n
 * Add/Remove water with mouse
 
 ## Rendering
-* Better grid topology (suck atm when it comes to water intersection & popping reduction)
+* Better grid topology (mediocre atm when it comes to water intersection & popping reduction)
 * Compute Irradiance Spherical Harmonic from Skybox to light water and terrain
+* Better fine waves (since simulation has its limits...) - simple but confusing normalmap atm
 * Grass
 * Culling
 * Other Vegetation?
