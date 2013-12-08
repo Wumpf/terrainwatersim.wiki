@@ -50,7 +50,7 @@ While being not very detailed [Theses slides](http://www.matthiasmueller.info/ta
 * Some Foam for fast water (also influenced by flow map)
 
 ### Sky Rendering
-Cheap gradient rendered with fullscreen triangle after everything else (todo)
+Athmospheric scattering, rendered into a fairly low res cubemap (doesn't realy need many pixels!). Since I honestly didn't want to spend much time on this complicated topic, I use an existing implementation described [by Florian Boesch here](http://codeflow.org/entries/2011/apr/13/advanced-webgl-part-2-sky-rendering/) and did some adjustments to fit my needs.
 
 ## Notes on Code
 * Using some fancy C++11 feature
@@ -63,7 +63,6 @@ Cheap gradient rendered with fullscreen triangle after everything else (todo)
 * Add/Remove water with mouse
 
 ## Rendering
-* Athmospheric Scattering
 * Better grid topology (suck atm when it comes to water intersection & popping reduction)
 * Compute Irradiance Spherical Harmonic from Skybox to light water and terrain
 * Grass
@@ -74,7 +73,6 @@ Cheap gradient rendered with fullscreen triangle after everything else (todo)
 * [Deferred MSAA](http://mynameismjp.wordpress.com/2010/08/16/deferred-msaa/) sounds like a good idea
 
 ## Simulation
-* Shared Memory Optimizations - there is much to gain!
 * Fancy erosion stuff
 * Wind
 * Rain/Evaporation
