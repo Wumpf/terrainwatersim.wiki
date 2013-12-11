@@ -41,7 +41,7 @@ While being not very detailed [Theses slides](http://www.matthiasmueller.info/ta
 ### Terrain Rendering
 * [Texture Blending](http://www.gamedev.net/page/resources/_/technical/graphics-programming-and-theory/advanced-terrain-texture-splatting-r3287#)
 * [Fresnel is great everywhere!](http://filmicgames.com/archives/557)
-* Screenspace Tesselation inspired by [this](https://developer.nvidia.com/sites/default/files/akamai/gamedev/files/sdk/11/TerrainTessellation_WhitePaper.pdf). Solved crack problem with triangle patches instead, no fine displacement map as described in the paper. Uses instancing, only 3 draw calls (one per Patch - full, one transition, two transisions)
+* Screenspace Tesselation inspired by [this](https://developer.nvidia.com/sites/default/files/akamai/gamedev/files/sdk/11/TerrainTessellation_WhitePaper.pdf). Solved crack problem with triangle patches instead, no fine displacement map as described in the paper. Uses instancing, only 3 draw calls (one per Patch - full, one transition, two transitions)
 
 ### Water Rendering
 * Reuses grid from terrain. Almost the same geometry setup, but cull patches under terrain in Control shader
@@ -50,7 +50,7 @@ While being not very detailed [Theses slides](http://www.matthiasmueller.info/ta
 * Some Foam for fast water (also influenced by flow map)
 
 ### Sky Rendering
-Athmospheric scattering, rendered into a fairly low res cubemap (doesn't realy need many pixels!). Since I honestly didn't want to spend much time on this complicated topic, I use an existing implementation described [by Florian Boesch here](http://codeflow.org/entries/2011/apr/13/advanced-webgl-part-2-sky-rendering/) and did some adjustments to fit my needs.
+Athmospheric scattering, rendered into a fairly low res cubemap (doesn't really need many pixels!). Since I honestly didn't want to spend much time on this complicated topic, I use an existing implementation described [by Florian Boesch here](http://codeflow.org/entries/2011/apr/13/advanced-webgl-part-2-sky-rendering/) and did some adjustments to fit my needs.
 
 ### Postprocessing
 Filmic Tonemapping with simple Luminance adaptation.
