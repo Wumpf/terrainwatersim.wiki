@@ -52,6 +52,9 @@ While being not very detailed [Theses slides](http://www.matthiasmueller.info/ta
 ### Sky Rendering
 Athmospheric scattering, rendered into a fairly low res cubemap (doesn't realy need many pixels!). Since I honestly didn't want to spend much time on this complicated topic, I use an existing implementation described [by Florian Boesch here](http://codeflow.org/entries/2011/apr/13/advanced-webgl-part-2-sky-rendering/) and did some adjustments to fit my needs.
 
+### Postprocessing
+Filmic Tonemapping with simple Luminance adaptation.
+
 ## Notes on Code
 * Using some fancy C++11 feature
 * Renderer is based on some gl wrapper classes that are **not** meant to abstract OpenGL but just to make things easier
