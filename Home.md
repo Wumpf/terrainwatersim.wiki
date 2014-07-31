@@ -29,10 +29,10 @@ While being not very detailed [Theses slides](http://www.matthiasmueller.info/ta
 * Two passes atm: Compute outgoing flow, Apply flow
 * Output flow map on the fly in second pass (RG16f)
 
-## Rendering
+## Rendering General
 * Simple Forward renderer
 * Gamma correct Rendering - it is [really simple](http://www.g-truc.net/post-0263.html), try it if you haven't already!
-* The definite [Fog](http://www.iquilezles.org/www/articles/fog/fog.htm)
+* The definite [Fog](http://www.iquilezles.org/www/articles/fog/fog.htm) ;)
 * One directional light atm
 
 ### Terrain Rendering
@@ -45,6 +45,9 @@ While being not very detailed [Theses slides](http://www.matthiasmueller.info/ta
 * tossed informations mainly from [this article](http://www.gamedev.net/page/reference/index.html/_/technical/graphics-programming-and-theory/rendering-water-as-a-post-process-effect-r2642) and from [this thread](http://www.gamedev.net/topic/527145-rendering-natural-waters-coefficients-conversion/) around until I something came out I was confident with
 * [Flow](http://www.slideshare.net/alexvlachos/siggraph-2010-water-flow-in-portal-2) from flowmap
 * Some Foam for fast water (also influenced by flow map)
+* ScreenSpace Reflections 
+  * since the water has arbitrary slopes and levels!
+  * accelerated with a custom "MaxMap" for faster raytracing
 
 ### Sky Rendering
 Athmospheric scattering, rendered into a fairly low res cubemap (doesn't really need many pixels!). Since I honestly didn't want to spend much time on this complicated topic, I use an existing implementation described [by Florian Boesch here](http://codeflow.org/entries/2011/apr/13/advanced-webgl-part-2-sky-rendering/) and did some adjustments to fit my needs.
