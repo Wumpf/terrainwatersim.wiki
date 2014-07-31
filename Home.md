@@ -1,4 +1,4 @@
-Some experiments with realtime water &amp; simulation on heightfield terrains, using OpenGL 4.3.
+Some experiments with realtime water simulation on heightfield terrains, using OpenGL 4.3.
 
 # Technology, How stuff works
 
