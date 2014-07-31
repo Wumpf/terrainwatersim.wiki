@@ -1,4 +1,4 @@
-Some experiments with realtime water &amp; erosion simulation on heightfield terrains, using OpenGL 4.3.
+Some experiments with realtime water &amp; simulation on heightfield terrains, using OpenGL 4.3.
 
 # Technology, How stuff works
 
@@ -29,9 +29,6 @@ While being not very detailed [Theses slides](http://www.matthiasmueller.info/ta
 * Two passes atm: Compute outgoing flow, Apply flow
 * Output flow map on the fly in second pass (RG16f)
 
-### Erosion Simulation
-(todo: Short explanation, give some references)
-
 ## Rendering
 * Simple Forward renderer
 * Gamma correct Rendering - it is [really simple](http://www.g-truc.net/post-0263.html), try it if you haven't already!
@@ -45,7 +42,7 @@ While being not very detailed [Theses slides](http://www.matthiasmueller.info/ta
 
 ### Water Rendering
 * Reuses grid from terrain. Almost the same geometry setup, but cull patches under terrain in Control shader
-* tossed informations mainly from [this article](http://www.gamedev.net/page/reference/index.html/_/technical/graphics-programming-and-theory/rendering-water-as-a-post-process-effect-r2642) and from (this thread)[http://www.gamedev.net/topic/527145-rendering-natural-waters-coefficients-conversion/] around until I something came out I was confident with
+* tossed informations mainly from [this article](http://www.gamedev.net/page/reference/index.html/_/technical/graphics-programming-and-theory/rendering-water-as-a-post-process-effect-r2642) and from [this thread](http://www.gamedev.net/topic/527145-rendering-natural-waters-coefficients-conversion/) around until I something came out I was confident with
 * [Flow](http://www.slideshare.net/alexvlachos/siggraph-2010-water-flow-in-portal-2) from flowmap
 * Some Foam for fast water (also influenced by flow map)
 
@@ -64,6 +61,7 @@ Filmic Tonemapping with simple Luminance adaptation.
 
 ## Handling
 * Add/Remove water with mouse
+Update: Possible now, but also happens when doing sth. in the TweakBar which is terribly annoying
 
 ## Rendering
 * Better grid topology (mediocre atm when it comes to water intersection & popping reduction)
@@ -77,7 +75,7 @@ Filmic Tonemapping with simple Luminance adaptation.
 * [Deferred MSAA](http://mynameismjp.wordpress.com/2010/08/16/deferred-msaa/) sounds like a good idea
 
 ## Simulation
-* Fancy erosion stuff
+* [Fancy erosion stuff](http://dl.acm.org/citation.cfm?id=1632592.1632622)
 * Wind
 * Rain/Evaporation
 * [Water Spray](https://smartech.gatech.edu/bitstream/handle/1853/3599/94-32.pdf;jsessionid=D2544DF87A92278ACE32D34E986C09BB.smart2?sequence=1)?
@@ -85,4 +83,7 @@ Filmic Tonemapping with simple Luminance adaptation.
 ## Misc
 * Moar sliders - make more stuff tweakable, still many magic numbers in code
 * Less sliders - make parameters more interdependant, compute stuff; make things tweakable the EASY way
+* Good default values
 * More OpenGL wrapper stuff - especially these Samplers are annoying!
+* Better specification of dependencies to ezEngine
+** Should only use major releases
