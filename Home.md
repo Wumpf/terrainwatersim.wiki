@@ -7,10 +7,11 @@ Some experiments with realtime water simulation on heightfield terrains, using O
 * OpenGL 4.3
 
 ## Dependencies
-* trunk version of [ezEngine](http://www.ezengine.net/) - I also taking a minor part in its development
-_(File IO, Memory Management, Basic Math, Window creation, Input, ...)_
+* [ezEngine](http://www.ezengine.net/) _(File IO, Memory Management, Basic Math, Window creation, Input, ...)_
+  * A while ago I took a minor part in its development 
 * [GLEW](http://glew.sourceforge.net/) (OpenGL function wrangler)
 * [AntTweakBar](anttweakbar.sourceforge.net/) _(DropIn solution for tweak variables)_
+* [stb_image](https://github.com/nothings/stb/) _(For simplistic texture loading)_
 
 ## Simulation
 * The most of the sources were already GPU orientated, but almost none of them used the features of modern hardware. I rearranged nearly everything and make very often use of Compute Shader, Indirect Draw and other modern features.
